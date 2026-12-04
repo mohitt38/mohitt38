@@ -30,7 +30,7 @@
 ### About
 
 Final-year B.Tech Computer Science (AI) student at **Geetanjali Institute of Technical Studies**, Udaipur · **CGPA 9.0/10**.  
-I design and ship practical AI products — grounded generation with RAG, language pipelines, and clean Python backends people can actually use.
+I design and ship practical AI products grounded generation with RAG, language pipelines, and clean Python backends people can actually use.
 
 **Currently building:** ContentX Python backend + AI generation workflows at Toba Tech · clinical NLP research systems · portfolio demos for RAG / OCR / meeting intelligence.
 
