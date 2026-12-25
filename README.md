@@ -12,7 +12,7 @@
 
 <br />
 
-<!-- Portfolio Tech Stack Icons (all 20 logos, theme-adaptive for dark & light GitHub) -->
+<!-- Portfolio Tech Stack Icons (all 19 logos, theme-adaptive for dark & light GitHub) -->
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="icons/cursor-dark.svg" /><img src="icons/cursor.svg" width="28" height="28" alt="Cursor" title="Cursor" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="icons/claude.svg" width="28" height="28" alt="Claude" title="Claude" />&nbsp;&nbsp;&nbsp;
@@ -34,8 +34,7 @@
   <img src="icons/opencv.svg" width="28" height="28" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;
   <img src="icons/git.svg" width="28" height="28" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="icons/github-dark.svg" /><img src="icons/github.svg" width="28" height="28" alt="GitHub" title="GitHub" /></picture>&nbsp;&nbsp;&nbsp;
-  <img src="icons/linux.svg" width="28" height="28" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
-  <img src="icons/redhat.svg" width="28" height="28" alt="Red Hat (RHCSA)" title="Red Hat (RHCSA)" />
+  <img src="icons/linux.svg" width="28" height="28" alt="Linux" title="Linux" />
 </p>
 
 <br />
@@ -133,7 +132,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | **Generative AI & RAG** | LangChain, Gemini 1.5 API, ChromaDB, Vector Embeddings, Prompt Engineering |
 | **ML & NLP** | Python, PyTorch, Hugging Face, Scikit-learn, spaCy, NLTK, BART |
 | **Backend & Data APIs** | FastAPI, Flask, Streamlit, Pandas, NumPy, RESTful APIs |
-| **Vision & Systems** | OpenCV, EasyOCR, Git, GitHub, Linux Shell Scripting, Red Hat (RHCSA) |
+| **Vision & Systems** | OpenCV, EasyOCR, Git, GitHub, Linux Shell Scripting |
 
 ---
 
@@ -143,7 +142,6 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 - **AI Agent Architect & Chatbot Builder** - IBM (2025)
 - **Prompt Engineering Specialization** - IBM SkillsBuild / CSRBOX (2024 - 2025)
 - **Data Science, ML, DL & NLP Masterclass** - Krish Naik (2024)
-- **RHCSA Linux Administration Training** - Red Hat Enterprise Linux Systems
 - **Volunteer:** Technical volunteer, *The 4th State - Plasma Exhibition*, Institute of Plasma Research (IPR)
 
 ---
