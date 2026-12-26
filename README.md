@@ -64,7 +64,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | **AI Research Intern** | Tech Adaptive Pandit Pty Ltd · Australia (Remote) | Jan 2026 - Jun 2026 |
 | **AI/ML Intern** | Grass Solutions Pvt. Ltd. · Udaipur | Jun 2025 - Aug 2025 |
 
-- **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation), cutting generative pipeline latency by 38%.
+- **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation).
 - **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and a book chapter on clinical automation.
 - **Grass Solutions:** Built end-to-end ML pipelines spanning data cleaning, feature engineering, model evaluation, and analytics dashboards with Scikit-learn, Pandas, and NumPy.
 
@@ -92,6 +92,18 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 ### Featured work
 
 <table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://mohit-nagda.vercel.app/#projects">UDR GO - Udaipur City Bus App</a></h3>
+      <p>Public transport platform for Udaipur: a passenger app in English and Hindi, an admin website and a Python backend. Covers 21 routes and 310 stops, with route search that works offline.</p>
+      <code>React Native</code> <code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/mohitt38/SkyGuard-AI">SkyGuard AI - Weather Sensor Fault Detection</a></h3>
+      <p>Finds faulty weather station readings and gives a reason for each alert. Built in a team of three, where I worked on the AI/ML, detection and APIs. <a href="https://skyguardai-live.vercel.app">Live demo</a></p>
+      <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>React</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/mohitt38/AgriNova-chatbot">AgriNova - Multilingual Agricultural Advisory</a></h3>
