@@ -65,7 +65,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | **AI/ML Intern** | Grass Solutions Pvt. Ltd. · Udaipur | Jun 2025 - Aug 2025 |
 
 - **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation).
-- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and a book chapter on clinical automation.
+- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; co-authored a research paper and authored a book chapter on clinical automation.
 - **Grass Solutions:** Built end-to-end ML pipelines spanning data cleaning, feature engineering, model evaluation, and analytics dashboards with Scikit-learn, Pandas, and NumPy.
 
 ---
@@ -75,7 +75,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 <table>
   <tr>
     <td width="50%">
-      <p><strong>Research paper</strong> · Author · <em>Camera-ready submission</em></p>
+      <p><strong>Research paper</strong> · Co-author · <em>Camera-ready submission</em></p>
       <h3>Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation</h3>
       <p>Healthcare AI · Clinical NLP · LLMs - comparative study of language models for clinically realistic SOAP documentation.</p>
     </td>
