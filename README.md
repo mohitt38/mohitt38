@@ -95,7 +95,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
   <tr>
     <td width="50%">
       <h3><a href="https://mohit-nagda.vercel.app/#projects">UDR GO - Udaipur City Bus App</a></h3>
-      <p>Public transport platform for Udaipur: a passenger app in English and Hindi, an admin website and a Python backend. Covers 21 routes and 310 stops, with route search that works offline.</p>
+      <p>Public transport platform for Udaipur: a passenger app in English and Hindi, an admin website and a Python backend. Covers 21 routes and more than 250 stops, with route search that works offline.</p>
       <code>React Native</code> <code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code>
     </td>
     <td width="50%">
