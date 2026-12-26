@@ -4,7 +4,7 @@
 
 # Mohit Nagda
 
-**Aspiring AI Engineer and Full-Stack Engineer · Generative AI · RAG · NLP · Python**
+**Aspiring AI Engineer and Software Developer · Generative AI · RAG · NLP · Python**
 
 *Real code. Vibe speed. Zero shortcuts. Building production LLM pipelines, RAG systems, clinical NLP, and Python backends.*
 
@@ -52,7 +52,7 @@ I design and ship practical AI systems bridging foundation models with determini
 
 **Focus areas:** Generative AI & RAG pipelines · Clinical NLP & Agentic workflows · Full-stack Python services · Computer Vision OCR.
 
-Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
+Open to **AI Engineer and Software Developer (SDE) roles**, **freelance**, and **research collaborations**.
 
 ---
 
