@@ -4,7 +4,7 @@
 
 # Mohit Nagda
 
-**AI Engineer · Generative AI · RAG · NLP · Python**
+**Aspiring AI Engineer and Full-Stack Engineer · Generative AI · RAG · NLP · Python**
 
 *Real code. Vibe speed. Zero shortcuts. Building production LLM pipelines, RAG systems, clinical NLP, and Python backends.*
 
@@ -12,11 +12,11 @@
 
 <br />
 
-<!-- Portfolio Tech Stack Icons (all 20 logos, theme-adaptive for dark & light GitHub) -->
+<!-- Portfolio Tech Stack Icons (all 19 logos, theme-adaptive for dark & light GitHub) -->
 <p align="center">
+  <img src="icons/claude.svg" width="28" height="28" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg" /><img src="icons/chatgpt.svg" width="28" height="28" alt="Codex" title="Codex" /></picture>&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="icons/cursor-dark.svg" /><img src="icons/cursor.svg" width="28" height="28" alt="Cursor" title="Cursor" /></picture>&nbsp;&nbsp;&nbsp;
-  <img src="icons/claude.svg" width="28" height="28" alt="Claude" title="Claude" />&nbsp;&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg" /><img src="icons/chatgpt.svg" width="28" height="28" alt="ChatGPT" title="ChatGPT" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="icons/python.svg" width="28" height="28" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
   <img src="icons/fastapi.svg" width="28" height="28" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
   <img src="icons/flask.svg" width="28" height="28" alt="Flask" title="Flask" />&nbsp;&nbsp;&nbsp;
@@ -34,8 +34,7 @@
   <img src="icons/opencv.svg" width="28" height="28" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;
   <img src="icons/git.svg" width="28" height="28" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="icons/github-dark.svg" /><img src="icons/github.svg" width="28" height="28" alt="GitHub" title="GitHub" /></picture>&nbsp;&nbsp;&nbsp;
-  <img src="icons/linux.svg" width="28" height="28" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
-  <img src="icons/redhat.svg" width="28" height="28" alt="Red Hat (RHCSA)" title="Red Hat (RHCSA)" />
+  <img src="icons/linux.svg" width="28" height="28" alt="Linux" title="Linux" />
 </p>
 
 <br />
@@ -65,8 +64,8 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | **AI Research Intern** | Tech Adaptive Pandit Pty Ltd · Australia (Remote) | Jan 2026 - Jun 2026 |
 | **AI/ML Intern** | Grass Solutions Pvt. Ltd. · Udaipur | Jun 2025 - Aug 2025 |
 
-- **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation), cutting generative pipeline latency by 38%.
-- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and co-authored a clinical automation paper.
+- **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation).
+- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and a book chapter on clinical automation.
 - **Grass Solutions:** Built end-to-end ML pipelines spanning data cleaning, feature engineering, model evaluation, and analytics dashboards with Scikit-learn, Pandas, and NumPy.
 
 ---
@@ -81,7 +80,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
       <p>Healthcare AI · Clinical NLP · LLMs - comparative study of language models for clinically realistic SOAP documentation.</p>
     </td>
     <td width="50%">
-      <p><strong>Book chapter</strong> · Co-author · <em>Under peer review</em></p>
+      <p><strong>Book chapter</strong> · Author · <em>Under peer review</em></p>
       <h3>Agentic AI-Based Clinical Automation Framework for Healthcare Systems</h3>
       <p>Agentic AI · Clinical workflows - multi-agent clinical automation framework with deterministic validation.</p>
     </td>
@@ -93,6 +92,18 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 ### Featured work
 
 <table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://mohit-nagda.vercel.app/#projects">UDR GO - Udaipur City Bus App</a></h3>
+      <p>Public transport platform for Udaipur: a passenger app in English and Hindi, an admin website and a Python backend. Covers 21 routes and 310 stops, with route search that works offline.</p>
+      <code>React Native</code> <code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/mohitt38/SkyGuard-AI">SkyGuard AI - Weather Sensor Fault Detection</a></h3>
+      <p>Finds faulty weather station readings and gives a reason for each alert. Built in a team of three, where I worked on the AI/ML, detection and APIs. <a href="https://skyguardai-live.vercel.app">Live demo</a></p>
+      <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>React</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/mohitt38/AgriNova-chatbot">AgriNova - Multilingual Agricultural Advisory</a></h3>
@@ -129,11 +140,11 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 
 | Category | Tools & Technologies |
 | --- | --- |
-| **AI Tools** | Cursor, Claude, ChatGPT |
+| **AI Tools** | Claude Code, Codex, Cursor |
 | **Generative AI & RAG** | LangChain, Gemini 1.5 API, ChromaDB, Vector Embeddings, Prompt Engineering |
 | **ML & NLP** | Python, PyTorch, Hugging Face, Scikit-learn, spaCy, NLTK, BART |
 | **Backend & Data APIs** | FastAPI, Flask, Streamlit, Pandas, NumPy, RESTful APIs |
-| **Vision & Systems** | OpenCV, EasyOCR, Git, GitHub, Linux Shell Scripting, Red Hat (RHCSA) |
+| **Vision & Systems** | OpenCV, EasyOCR, Git, GitHub, Linux Shell Scripting |
 
 ---
 
@@ -143,7 +154,6 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 - **AI Agent Architect & Chatbot Builder** - IBM (2025)
 - **Prompt Engineering Specialization** - IBM SkillsBuild / CSRBOX (2024 - 2025)
 - **Data Science, ML, DL & NLP Masterclass** - Krish Naik (2024)
-- **RHCSA Linux Administration Training** - Red Hat Enterprise Linux Systems
 - **Volunteer:** Technical volunteer, *The 4th State - Plasma Exhibition*, Institute of Plasma Research (IPR)
 
 ---
