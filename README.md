@@ -4,7 +4,7 @@
 
 # Mohit Nagda
 
-**AI Engineer · Generative AI · RAG · NLP · Python**
+**Aspiring AI Engineer and Full-Stack Engineer · Generative AI · RAG · NLP · Python**
 
 *Real code. Vibe speed. Zero shortcuts. Building production LLM pipelines, RAG systems, clinical NLP, and Python backends.*
 
@@ -14,9 +14,9 @@
 
 <!-- Portfolio Tech Stack Icons (all 19 logos, theme-adaptive for dark & light GitHub) -->
 <p align="center">
+  <img src="icons/claude.svg" width="28" height="28" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg" /><img src="icons/chatgpt.svg" width="28" height="28" alt="Codex" title="Codex" /></picture>&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="icons/cursor-dark.svg" /><img src="icons/cursor.svg" width="28" height="28" alt="Cursor" title="Cursor" /></picture>&nbsp;&nbsp;&nbsp;
-  <img src="icons/claude.svg" width="28" height="28" alt="Claude" title="Claude" />&nbsp;&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg" /><img src="icons/chatgpt.svg" width="28" height="28" alt="ChatGPT" title="ChatGPT" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="icons/python.svg" width="28" height="28" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
   <img src="icons/fastapi.svg" width="28" height="28" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
   <img src="icons/flask.svg" width="28" height="28" alt="Flask" title="Flask" />&nbsp;&nbsp;&nbsp;
@@ -65,7 +65,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | **AI/ML Intern** | Grass Solutions Pvt. Ltd. · Udaipur | Jun 2025 - Aug 2025 |
 
 - **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation), cutting generative pipeline latency by 38%.
-- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and co-authored a clinical automation paper.
+- **Tech Adaptive Pandit:** Conducted applied LLM research for autonomous clinical SOAP note generation and hallucination mitigation; authored a research paper and a book chapter on clinical automation.
 - **Grass Solutions:** Built end-to-end ML pipelines spanning data cleaning, feature engineering, model evaluation, and analytics dashboards with Scikit-learn, Pandas, and NumPy.
 
 ---
@@ -80,7 +80,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
       <p>Healthcare AI · Clinical NLP · LLMs - comparative study of language models for clinically realistic SOAP documentation.</p>
     </td>
     <td width="50%">
-      <p><strong>Book chapter</strong> · Co-author · <em>Under peer review</em></p>
+      <p><strong>Book chapter</strong> · Author · <em>Under peer review</em></p>
       <h3>Agentic AI-Based Clinical Automation Framework for Healthcare Systems</h3>
       <p>Agentic AI · Clinical workflows - multi-agent clinical automation framework with deterministic validation.</p>
     </td>
@@ -128,7 +128,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 
 | Category | Tools & Technologies |
 | --- | --- |
-| **AI Tools** | Cursor, Claude, ChatGPT |
+| **AI Tools** | Claude Code, Codex, Cursor |
 | **Generative AI & RAG** | LangChain, Gemini 1.5 API, ChromaDB, Vector Embeddings, Prompt Engineering |
 | **ML & NLP** | Python, PyTorch, Hugging Face, Scikit-learn, spaCy, NLTK, BART |
 | **Backend & Data APIs** | FastAPI, Flask, Streamlit, Pandas, NumPy, RESTful APIs |
