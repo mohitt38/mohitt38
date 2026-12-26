@@ -61,7 +61,7 @@ Open to **AI Engineer roles**, **freelance**, and **research collaborations**.
 | Role | Organization | Timeline |
 | --- | --- | --- |
 | **Full Stack Intern** | Toba Tech Solutions · Udaipur | Jul 2026 - Nov 2026 |
-| **AI Research Intern** | Tech Adaptive Pandit Pty Ltd · Australia (Remote) | Jan 2026 - Jun 2026 |
+| **AI Research Intern** | Tech Adaptive Pandit Pty Ltd · Australia (Remote) | Dec 2025 - Jun 2026 |
 | **AI/ML Intern** | Grass Solutions Pvt. Ltd. · Udaipur | Jun 2025 - Aug 2025 |
 
 - **Toba Tech Solutions:** Architected backend services for **ContentX** (FastAPI, Python, AI image synthesis & script transformation).
