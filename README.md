@@ -153,7 +153,7 @@ Open to **AI Engineer and Software Developer (SDE) roles**, **freelance**, and *
 - **B.Tech in Computer Science (AI Specialization)** - Geetanjali Institute of Technical Studies, Udaipur (2023 - 2027) · **CGPA 9.0 / 10.0**
 - **AI Agent Architect & Chatbot Builder** - IBM (2025)
 - **Prompt Engineering Specialization** - IBM SkillsBuild / CSRBOX (2024 - 2025)
-- **Data Science, ML, DL & NLP Masterclass** - Krish Naik (2024)
+- **Data Science, ML, DL & NLP Masterclass** - Krish Naik (2025)
 - **Volunteer:** Technical volunteer, *The 4th State - Plasma Exhibition*, Institute of Plasma Research (IPR)
 
 ---
